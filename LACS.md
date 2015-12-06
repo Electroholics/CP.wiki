@@ -66,7 +66,7 @@ Type the Following commands in terminal
 `sudo python setup.py install`  
 
 ### 6. Cloning LACS Projects
-* `git clone https://github.com/Electroholics/CP`  
+* `git clone https://github.com/Electroholics/CP.git`  
 * `cd CP/LACS`  
 * `sudo python main.py`  
 * Press Ctrl+C  
