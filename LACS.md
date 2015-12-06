@@ -46,10 +46,10 @@ _If you want to save space on the SD Card, you can delete some of the images ins
 - [Official Documentation](OFFICIAL DOCUMENTATION-https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
 ### 3. Downloading and Installing official library to enable SPI communication with Python
-Type the Following commands in terminal 
-`git clone https://github.com/lthiery/SPI-Py`
-`cd SPI-Py`
-`sudo python setup.py install`
+Type the Following commands in terminal   
+`$ git clone https://github.com/lthiery/SPI-Py`  
+`$ cd SPI-Py`  
+`$ sudo python setup.py install`  
 
 
 
