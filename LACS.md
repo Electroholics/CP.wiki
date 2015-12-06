@@ -1,7 +1,8 @@
-## Lab Access Control System 
 
-## Software Requirements:
-
+## Hardware Requirements:
+1. Raspberry Pi Model B+
+2. Switch Mode Power Supply
+3. Interfacing MI-Fare 13.56 MHz based RFID reader
 
 
 ***
@@ -52,6 +53,24 @@ Type the Following commands in terminal
 `$ sudo python setup.py install`  
 
 
+### 4. Getting MFRC522 package
+`git clone https://github.com/mxgxw/MFRC522-python`  
+`cd MFRC522-python`  
+`cp MFRC522.py <relative or absolute path of your directory>`
 
 
+### 5. Installing GPIO for python:
+`wget https://pypi.python.org/packages/source/R/RPi.GPIO-0.5.4.tar.gz`
+`tar -zxf RPi.GPIO-0.5.4.tar.gz`  
+`cd RPi.GPIO-0.5.4`  
+`sudo python setup.py install`  
+
+### 6. Cloning LACS Projects
+* `git clone https://github.com/Electroholics/CP`  
+* `cd CP/LACS`  
+* `sudo python main.py`  
+* Press Ctrl+C  
+* `bg`
+* Press Enter
+  
 ***
