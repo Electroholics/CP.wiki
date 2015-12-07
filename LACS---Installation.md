@@ -62,8 +62,6 @@ Type the Following commands in terminal
 * `git clone https://github.com/Electroholics/CP.git`  
 * `cd CP/LACS`  
 * `sudo python main.py`  
-* Press Ctrl+C  
-* `bg`
-* Press Enter
+
   
 ***
